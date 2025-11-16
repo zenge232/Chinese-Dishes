@@ -1,0 +1,144 @@
+/* Reset & general styling */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #fff9c4;
+  color: #222121;
+}
+
+/* Main wrapper */
+.app {
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/* Left dishes and Right (ingredients) layout */
+.main-layout {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/*dishes*/
+.Menu {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.category-images {
+  display: grid;
+  grid-template-columns: repeat(2, 220px); /* 2 dishes per row */
+  gap: 40px;
+  justify-content: center;
+}
+
+/* dish block */
+.image-with-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* dish image */
+.dish-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* dish name */
+.image-name {
+  font-weight: bold;
+  font-size: 16px;
+  color: #555;
+}
+
+/* drop box under each dish */
+.FavBoard {
+  background-color: #ffefa0;
+  border-radius: 20px;
+  box-shadow: inset 0 4px 10px rgba(0,0,0,0.05);
+  width: 420px;     /* bigger to fit 3 large ingredients */
+  height: 180px;    /* bigger height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 15px;
+  overflow: hidden;
+}
+
+/* dropped ingredient images */
+.dropped-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  cursor: grab;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.dropped-image:active {
+  transform: scale(1.05);
+}
+
+/* ingredients */
+.ingredient-panel {
+  width: 280px;
+  background-color: #f1ae88;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.ingredient-panel h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* list of ingredients */
+.ingredient-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ingredient tile container */
+.ingredient-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ingredient images (same size as dishes) */
+.ingredient-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  cursor: grab;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.ingredient-img:active {
+  transform: scale(1.05);
+}
+
+.ingredient-name {
+  font-size: 14px;
+  font-weight: bold;
+  color: #555;
+}
